@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refuerzo Académico Profesional | Éxito Garantizado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --morado: #6a1b9a;
+            --fucsia: #d81b60;
+            --amarillo: #ffca28;
+            --verde-wa: #25d366;
+            --azul-confianza: #1976d2;
+            --fondo: #fef9f3;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--fondo);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'Fredoka One', cursive; color: var(--morado); }
+
+        /* Header / Hero */
+        header {
+            background: linear-gradient(135deg, var(--morado), var(--fucsia));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 8px solid var(--amarillo);
+        }
+
+        .hero-content h1 { color: white; font-size: 2.8rem; margin-bottom: 10px; text-shadow: 2px 2px 0px rgba(0,0,0,0.2); }
+        .hero-content p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; font-weight: 600; }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        /* Sección de Garantía */
+        .garantia-box {
+            background: white;
+            border: 3px dashed var(--morado);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: -50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .badge-profesional {
+            background: var(--azul-confianza);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Grid de Beneficios */
+        .grid-beneficios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .beneficio-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 5px solid var(--fucsia);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .beneficio-card h3 { font-size: 1.1rem; margin-top: 0; color: var(--fucsia); }
+
+        /* Sección de "Por qué nosotros" */
+        .expertos {
+            background: var(--morado);
+            color: white;
+            padding: 40px;
+            border-radius: 30px;
+            margin: 40px 0;
+        }
+
+        .expertos h2 { color: var(--amarillo); }
+
+        /* Lista Check */
+        .check-list { list-style: none; padding: 0; }
+        .check-list li { margin-bottom: 15px; display: flex; align-items: flex-start; }
+        .check-list li::before { content: "✅"; margin-right: 15px; }
+
+        /* Botones */
+        .cta-container { text-align: center; padding: 40px 0; position: sticky; bottom: 20px; }
+        .btn-principal {
+            background: var(--verde-wa);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-principal:hover { transform: scale(1.05); }
+
+        @media (max-width: 600px) {
+            .hero-content h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <span class="badge-profesional">Educación de Alto Nivel</span>
+            <h1>Clases de Refuerzo que Sí Funcionan</h1>
+            <p>Transformamos la frustración escolar en excelentes calificaciones con pedagogos expertos.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section class="garantia-box">
+            <h2>Nuestra Promesa: Clases Garantizadas</h2>
+            <p>No somos solo estudiantes dando tutorías. Somos <strong>profesionales con años de experiencia</strong> dedicados a entender cómo aprende tu hijo. Si el tema es difícil, lo explicamos mil veces de formas diferentes hasta que lo domine.</p>
+            <div style="font-size: 1.5rem; color: var(--fucsia); font-weight: bold;">Desde $5 / Hora</div>
+        </section>
+
+        <section class="grid-beneficios">
+            <div class="beneficio-card">
+                <h3>👨‍🏫 Profesionales Titulados</h3>
+                <p>Tu hijo no improvisará. Recibirá guía de docentes que conocen el currículo escolar actual.</p>
+            </div>
+            <div class="beneficio-card">
+                <h3>📊 Mejora de Notas Real</h3>
+                <p>Enfocamos el esfuerzo en los puntos débiles para ver resultados desde la primera semana.</p>
+            </div>
+            <div class="beneficio-card">
+                <h3>🧠 Técnicas de Estudio</h3>
+                <p>No solo resolvemos la tarea; les enseñamos <strong>cómo estudiar solos</strong> en el futuro.</p>
+            </div>
+        </section>
+
+        <section class="expertos">
+            <h2>¿Por qué confiar el futuro de tus hijos en nosotros?</h2>
+            <ul class="check-list">
+                <li><strong>Métodos Interactivos:</strong> Olvida las clases aburridas. Usamos herramientas que mantienen al niño motivado y enfocado.</li>
+                <li><strong>Preparación Estratégica:</strong> Simulamos exámenes reales para que lleguen al aula sin nervios y con total seguridad.</li>
+                <li><strong>Apoyo Integral:</strong> Cubrimos Primaria y Secundaria en todas las materias clave.</li>
+                <li><strong>Paciencia Infinita:</strong> Entendemos que cada niño tiene su ritmo. Creamos un ambiente seguro, sin presión y con mucha motivación.</li>
+            </ul>
+        </section>
+
+        <section style="text-align: center; margin: 50px 0;">
+            <h2>¡No esperes a que bajen las notas!</h2>
+            <p>Asegura el cupo de tu hijo y dale la ventaja académica que necesita para destacar.</p>
+        </section>
+
+        <div class="cta-container">
+            <a href="https://wa.me/593998894898" class="btn-whatsapp btn-principal">
+                📱 ¡Quiero Agendar una Clase Ahora!
+            </a>
+            <p style="margin-top: 10px; font-size: 0.8rem; color: #666;">Respuesta inmediata por WhatsApp</p>
+        </div>
+
+    </div>
+
+    <footer style="text-align: center; padding: 40px; color: #999;">
+        <p>Lunes a Sábado | 0998894898</p>
+    </footer>
+
+</body>
+</html>
