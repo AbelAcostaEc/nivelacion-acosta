@@ -1,479 +1,573 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-EC">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- SEO Optimization -->
-    <meta name="description" content="Refuerzo Académico Profesional y tutorías personalizadas. Mejora de notas garantizada. Profesionales expertos en nivelaciones ACOSTA.">
-    <meta name="keywords" content="refuerzo académico, tutorías, clases particulares, nivelaciones ACOSTA, ayuda escolar, mejorar notas, educación">
-    <meta name="author" content="Nivelaciones Acosta">
-    <meta name="robots" content="index, follow">
-    <!-- Open Graph for Social Media -->
-    <meta property="og:title" content="Refuerzo Académico Profesional | Éxito Garantizado">
-    <meta property="og:description" content="Mejora las notas de tus hijos con expertos en educación. nivelaciones ACOSTA ofrece el mejor refuerzo académico garantizado.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="./animated_students.png">
-    
-    <title>Refuerzo Académico Profesional | Éxito Garantizado</title>
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --morado: #6a1b9a;
-            --morado-oscuro: #4a148c;
-            --fucsia: #d81b60;
-            --amarillo: #ffca28;
-            --verde-wa: #25d366;
-            --verde-wa-hover: #128c7e;
-            --azul-confianza: #1976d2;
-            --fondo: #fcf8f2;
-            --texto: #333333;
-            --blanco: #ffffff;
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refuerzo escolar en Los Dos Puentes | Nivelaciones Acosta</title>
+  <meta name="description" content="Refuerzo escolar y nivelación para estudiantes de 1.º a 6.º de Básica en Los Dos Puentes, Sur de Quito. Clases desde $5 por hora con una docente de 15 años de experiencia.">
+  <meta name="author" content="Nivelaciones Acosta">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#17365d">
+  <link rel="canonical" href="https://nivelaciones-acosta.netlify.app/">
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:site_name" content="Nivelaciones Acosta">
+  <meta property="og:title" content="Refuerzo escolar y nivelación en Los Dos Puentes">
+  <meta property="og:description" content="Acompañamiento para estudiantes de 1.º a 6.º de Básica. Docente con 15 años de experiencia. Clases desde $5 por hora.">
+  <meta property="og:url" content="https://nivelaciones-acosta.netlify.app/">
+  <meta property="og:image" content="https://nivelaciones-acosta.netlify.app/flyer-refuerzo-escolar.webp">
+  <meta property="og:image:alt" content="Flyer de refuerzo escolar y nivelación de Nivelaciones Acosta">
 
-        body {
-            font-family: 'Quicksand', sans-serif;
-            background-color: var(--fondo);
-            color: var(--texto);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Nivelaciones Acosta",
+    "url": "https://nivelaciones-acosta.netlify.app/",
+    "telephone": "+593998894898",
+    "description": "Refuerzo escolar y nivelación para estudiantes de 1.º a 6.º de Básica.",
+    "areaServed": ["Los Dos Puentes", "Sur de Quito", "La Villaflora"],
+    "priceRange": "Desde $5 por hora"
+  }
+  </script>
 
-        h1, h2, h3, h4 { 
-            font-family: 'Fredoka One', cursive; 
-            color: var(--morado); 
-            font-weight: normal;
-        }
+  <style>
+    :root {
+      --navy: #17365d;
+      --navy-dark: #102a48;
+      --teal: #2aa9a1;
+      --teal-dark: #167f7a;
+      --yellow: #f5c451;
+      --cream: #fff9ef;
+      --pale: #eaf5f4;
+      --white: #ffffff;
+      --ink: #203040;
+      --muted: #607080;
+      --line: #dce7e6;
+      --shadow: 0 24px 60px rgba(16, 42, 72, 0.12);
+      --radius: 28px;
+      --container: 1160px;
+    }
 
-        /* Header / Hero */
-        header {
-            background: linear-gradient(135deg, var(--morado-oscuro) 0%, var(--morado) 50%, var(--fucsia) 100%);
-            color: var(--blanco);
-            padding: 100px 20px;
-            position: relative;
-            overflow: hidden;
-            border-bottom: 8px solid var(--amarillo);
-        }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
 
-        /* Decorative background shapes */
-        header::before {
-            content: '';
-            position: absolute;
-            top: -50px;
-            left: -50px;
-            width: 200px;
-            height: 200px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-        }
-        
-        header::after {
-            content: '';
-            position: absolute;
-            bottom: -80px;
-            right: -20px;
-            width: 300px;
-            height: 300px;
-            background: rgba(255, 202, 40, 0.2);
-            border-radius: 50%;
-        }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { color: var(--navy); line-height: 1.08; letter-spacing: -0.03em; }
+    h1 { font-size: clamp(2.65rem, 6vw, 5.25rem); margin-bottom: 1.25rem; }
+    h2 { font-size: clamp(2rem, 4vw, 3.35rem); margin-bottom: 1rem; }
+    h3 { font-size: 1.3rem; margin-bottom: 0.65rem; }
+    p { font-size: 1.05rem; }
 
-        .hero-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 40px;
-            position: relative;
-            z-index: 2;
-        }
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 999;
+      padding: 10px 16px;
+      border-radius: 10px;
+      color: var(--white);
+      background: var(--navy);
+      transform: translateY(-160%);
+    }
+    .skip-link:focus { transform: translateY(0); }
 
-        .hero-content {
-            flex: 1;
-            text-align: left;
-        }
+    .container { width: min(calc(100% - 40px), var(--container)); margin-inline: auto; }
+    .section { padding: 92px 0; }
+    .section-header { max-width: 720px; margin-bottom: 44px; }
+    .section-header p { color: var(--muted); font-size: 1.12rem; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 14px;
+      color: var(--teal-dark);
+      font-size: 0.87rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 4px; border-radius: 99px; background: var(--yellow); }
 
-        .hero-content h1 { 
-            color: var(--blanco); 
-            font-size: 3.5rem; 
-            line-height: 1.1;
-            margin-top: 15px;
-            margin-bottom: 20px; 
-            text-shadow: 2px 2px 0px rgba(0,0,0,0.2); 
-        }
+    .site-header {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 20;
+      padding: 22px 0;
+      color: var(--white);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { text-decoration: none; font-weight: 900; font-size: 1.16rem; letter-spacing: -0.02em; }
+    .brand span { color: var(--yellow); }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { color: rgba(255,255,255,.88); text-decoration: none; font-weight: 700; font-size: .95rem; }
+    .nav-links a:hover { color: var(--yellow); }
 
-        .hero-content p { 
-            font-size: 1.25rem; 
-            max-width: 500px; 
-            font-weight: 600; 
-            margin-bottom: 30px;
-            color: rgba(255, 255, 255, 0.95);
-        }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 24px;
+      border: 2px solid transparent;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 850;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button:focus-visible, a:focus-visible, summary:focus-visible { outline: 4px solid rgba(245,196,81,.75); outline-offset: 3px; }
+    .button-primary { color: var(--navy-dark); background: var(--yellow); box-shadow: 0 12px 28px rgba(245,196,81,.24); }
+    .button-primary:hover { background: #ffd365; box-shadow: 0 16px 34px rgba(245,196,81,.3); }
+    .button-secondary { color: var(--white); border-color: rgba(255,255,255,.72); background: rgba(255,255,255,.08); }
+    .button-secondary:hover { background: rgba(255,255,255,.16); }
 
-        .hero-image {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-        }
+    .hero {
+      position: relative;
+      min-height: 820px;
+      display: grid;
+      align-items: end;
+      padding: 132px 0 0;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 82% 18%, rgba(42,169,161,.72) 0 12%, transparent 12.5%),
+        radial-gradient(circle at 91% 34%, rgba(245,196,81,.95) 0 4%, transparent 4.3%),
+        linear-gradient(135deg, var(--navy-dark), var(--navy) 56%, #1e5072);
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: -6%; right: -6%; bottom: -68px;
+      height: 150px;
+      border-radius: 50% 50% 0 0;
+      background: var(--cream);
+    }
+    .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.08fr .92fr; align-items: end; gap: 54px; }
+    .hero-copy { padding-bottom: 145px; }
+    .hero h1 { color: var(--white); }
+    .hero h1 strong { display: block; color: var(--yellow); }
+    .hero-lead { max-width: 660px; margin-bottom: 30px; color: rgba(255,255,255,.9); font-size: clamp(1.1rem, 2vw, 1.28rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-notes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-note { padding: 8px 14px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.08); font-size: .91rem; font-weight: 750; }
 
-        .hero-image img {
-            max-width: 100%;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-            border: 4px solid rgba(255, 255, 255, 0.2);
-            transform: rotate(2deg);
-            transition: transform 0.3s ease;
-        }
+    .hero-visual { position: relative; min-height: 650px; display: flex; align-items: end; justify-content: center; }
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      width: min(470px, 90%);
+      aspect-ratio: 1;
+      bottom: 75px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--yellow), #ffdd83);
+      box-shadow: 0 0 0 24px rgba(255,255,255,.08);
+    }
+    .hero-visual img { position: relative; z-index: 2; width: min(570px, 100%); max-height: 690px; object-fit: contain; object-position: bottom; }
+    .price-badge {
+      position: absolute;
+      z-index: 3;
+      right: 0;
+      bottom: 128px;
+      min-width: 190px;
+      padding: 18px 22px;
+      border-radius: 24px;
+      color: var(--navy-dark);
+      background: var(--white);
+      box-shadow: var(--shadow);
+      transform: rotate(2deg);
+    }
+    .price-badge span { display: block; color: var(--teal-dark); font-size: .76rem; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+    .price-badge strong { display: block; font-size: 2rem; line-height: 1.1; }
 
-        .hero-image img:hover {
-            transform: rotate(0deg) scale(1.02);
-        }
+    .trust-strip { position: relative; z-index: 5; margin-top: -42px; }
+    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow); overflow: hidden; }
+    .trust-item { padding: 30px; }
+    .trust-item + .trust-item { border-left: 1px solid var(--line); }
+    .trust-item strong { display: block; margin-bottom: 4px; color: var(--navy); font-size: 1.22rem; }
+    .trust-item span { color: var(--muted); }
 
-        .container { 
-            max-width: 1100px; 
-            margin: 0 auto; 
-            padding: 0 20px; 
-        }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .service-card {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255,255,255,.72);
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); border-color: rgba(42,169,161,.45); box-shadow: 0 18px 40px rgba(16,42,72,.08); }
+    .service-number { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 20px; border-radius: 14px; color: var(--white); background: var(--teal); font-weight: 900; }
+    .service-card p { margin-bottom: 0; color: var(--muted); }
 
-        /* Sección de Garantía */
-        .garantia-box {
-            background: var(--blanco);
-            border: 3px dashed var(--morado);
-            padding: 40px;
-            border-radius: 20px;
-            margin-top: -60px;
-            position: relative;
-            z-index: 10;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            transition: transform 0.3s ease;
-        }
-        
-        .garantia-box:hover {
-            transform: translateY(-5px);
-        }
+    .method { background: var(--navy); color: var(--white); overflow: hidden; }
+    .method-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 76px; align-items: center; }
+    .form-preview { position: relative; padding: 24px; border-radius: 32px; background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.04)); }
+    .form-preview img { width: 100%; border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+    .method h2 { color: var(--white); }
+    .method .eyebrow { color: #82ded8; }
+    .method-intro { color: rgba(255,255,255,.8); }
+    .steps { display: grid; gap: 16px; margin-top: 30px; }
+    .step { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: start; padding: 18px; border: 1px solid rgba(255,255,255,.14); border-radius: 20px; background: rgba(255,255,255,.07); }
+    .step-number { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; color: var(--navy-dark); background: var(--yellow); font-weight: 900; }
+    .step strong { display: block; margin-bottom: 4px; color: var(--white); font-size: 1.06rem; }
+    .step p { margin-bottom: 0; color: rgba(255,255,255,.72); font-size: .98rem; }
+    .method-note { margin-top: 24px; padding: 16px 18px; border-left: 4px solid var(--teal); color: rgba(255,255,255,.76); background: rgba(0,0,0,.14); }
 
-        .badge-profesional {
-            background: var(--azul-confianza);
-            color: var(--blanco);
-            padding: 8px 20px;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            font-weight: bold;
-            display: inline-block;
-            box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
-        }
+    .experience-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 54px; align-items: center; }
+    .experience-card { padding: 38px; border-radius: var(--radius); background: var(--pale); }
+    .experience-card blockquote { margin: 0 0 22px; color: var(--navy); font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 850; line-height: 1.25; letter-spacing: -.03em; }
+    .experience-card p { margin-bottom: 0; color: var(--muted); }
+    .proof-list { display: grid; gap: 14px; padding: 0; margin: 28px 0 0; list-style: none; }
+    .proof-list li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; }
+    .proof-list li::before { content: "✓"; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: var(--white); background: var(--teal); font-weight: 900; }
 
-        .precio-tag {
-            background: var(--amarillo);
-            color: var(--morado-oscuro);
-            font-size: 1.8rem;
-            font-weight: 700;
-            font-family: 'Fredoka One', cursive;
-            padding: 10px 30px;
-            border-radius: 50px;
-            margin-top: 20px;
-            box-shadow: 0 5px 15px rgba(255, 202, 40, 0.4);
-            display: inline-block;
-            transform: rotate(-2deg);
-        }
+    .modalities { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .modality-card { position: relative; padding: 36px; border-radius: var(--radius); background: var(--white); box-shadow: 0 16px 44px rgba(16,42,72,.08); overflow: hidden; }
+    .modality-card::after { content: ""; position: absolute; width: 120px; height: 120px; right: -40px; bottom: -45px; border-radius: 50%; background: var(--pale); }
+    .modality-label { display: inline-block; margin-bottom: 18px; padding: 7px 12px; border-radius: 999px; color: var(--teal-dark); background: var(--pale); font-size: .82rem; font-weight: 850; text-transform: uppercase; letter-spacing: .08em; }
+    .modality-card p { color: var(--muted); }
+    .modality-card strong { color: var(--navy); }
 
-        /* Grid de Beneficios */
-        .grid-beneficios {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin: 60px 0;
-        }
+    .faq { background: var(--white); }
+    .faq-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 64px; align-items: start; }
+    .faq-list { display: grid; gap: 12px; }
+    details { padding: 0 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--cream); }
+    summary { position: relative; padding: 20px 38px 20px 0; cursor: pointer; color: var(--navy); font-size: 1.05rem; font-weight: 820; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 0; top: 14px; color: var(--teal-dark); font-size: 1.7rem; font-weight: 500; }
+    details[open] summary::after { content: "−"; }
+    details p { padding-bottom: 20px; margin-bottom: 0; color: var(--muted); }
 
-        .beneficio-card {
-            background: var(--blanco);
-            padding: 30px;
-            border-radius: 20px;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            transition: all 0.3s ease;
-            border-top: 5px solid var(--fucsia);
-        }
-        
-        .beneficio-card:nth-child(2) { border-color: var(--morado); }
-        .beneficio-card:nth-child(3) { border-color: var(--azul-confianza); }
+    .final-cta { padding: 76px 0; background: var(--teal); }
+    .cta-box { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; padding: 48px; border-radius: 34px; color: var(--white); background: var(--navy); box-shadow: var(--shadow); }
+    .cta-box h2 { max-width: 700px; margin-bottom: 10px; color: var(--white); }
+    .cta-box p { margin-bottom: 0; color: rgba(255,255,255,.76); }
 
-        .beneficio-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
-        }
+    footer { padding: 42px 0 100px; color: var(--muted); background: var(--cream); }
+    .footer-grid { display: flex; justify-content: space-between; gap: 30px; align-items: end; }
+    .footer-brand { color: var(--navy); font-weight: 900; }
+    .footer-brand span { color: var(--teal-dark); }
+    .footer-small { font-size: .92rem; }
 
-        .beneficio-icon {
-            font-size: 3rem;
-            margin-bottom: 15px;
-            display: inline-block;
-        }
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 100;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 56px;
+      padding: 0 20px;
+      border-radius: 999px;
+      color: var(--white);
+      background: #168f55;
+      box-shadow: 0 14px 34px rgba(22,143,85,.3);
+      text-decoration: none;
+      font-weight: 850;
+    }
+    .floating-wa::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--white); box-shadow: 0 0 0 5px rgba(255,255,255,.18); }
 
-        .beneficio-card h3 { 
-            font-size: 1.4rem; 
-            margin-bottom: 15px; 
-            color: var(--morado-oscuro); 
-        }
+    @media (max-width: 940px) {
+      .nav-links a:not(.button) { display: none; }
+      .hero { min-height: auto; }
+      .hero-grid { grid-template-columns: 1fr; gap: 0; }
+      .hero-copy { padding: 70px 0 20px; text-align: center; }
+      .hero-lead { margin-inline: auto; }
+      .hero-actions, .hero-notes { justify-content: center; }
+      .hero-visual { min-height: 540px; }
+      .hero-visual img { max-height: 560px; }
+      .price-badge { right: 7%; bottom: 100px; }
+      .trust-grid, .services-grid { grid-template-columns: 1fr; }
+      .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
+      .method-grid, .experience-grid, .faq-grid { grid-template-columns: 1fr; }
+      .form-preview { max-width: 560px; margin-inline: auto; }
+      .cta-box { grid-template-columns: 1fr; text-align: center; }
+      .cta-box .button { justify-self: center; }
+    }
 
-        .beneficio-card p {
-            color: #555;
-            font-size: 1.05rem;
-        }
+    @media (max-width: 680px) {
+      .container { width: min(calc(100% - 28px), var(--container)); }
+      .section { padding: 68px 0; }
+      .site-header { padding-top: 16px; }
+      .brand { font-size: 1rem; }
+      .nav .button { min-height: 44px; padding: 0 15px; font-size: .88rem; }
+      .hero { padding-top: 92px; }
+      .hero-copy { padding-top: 48px; }
+      .hero-actions { display: grid; }
+      .hero-actions .button { width: 100%; }
+      .hero-visual { min-height: 460px; }
+      .hero-visual::before { bottom: 56px; }
+      .hero-visual img { max-height: 470px; }
+      .price-badge { right: 0; bottom: 95px; min-width: 160px; padding: 15px 18px; }
+      .price-badge strong { font-size: 1.6rem; }
+      .trust-strip { margin-top: -22px; }
+      .trust-item, .service-card, .modality-card { padding: 24px; }
+      .modalities { grid-template-columns: 1fr; }
+      .method-grid { gap: 42px; }
+      .experience-grid, .faq-grid { gap: 38px; }
+      .experience-card { padding: 28px; }
+      .cta-box { padding: 32px 24px; }
+      .footer-grid { display: grid; text-align: center; justify-content: center; }
+      .floating-wa { right: 14px; bottom: 14px; left: 14px; justify-content: center; }
+      footer { padding-bottom: 110px; }
+    }
 
-        /* Sección de "Por qué nosotros" */
-        .expertos {
-            background: var(--morado);
-            color: var(--blanco);
-            padding: 60px 40px;
-            border-radius: 30px;
-            margin: 60px 0;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 20px 40px rgba(106, 27, 154, 0.2);
-        }
-        
-        .expertos::before {
-            content: '';
-            position: absolute;
-            top: 0; right: 0; bottom: 0; left: 0;
-            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4xKSIvPjwvc3ZnPg==') repeat;
-            opacity: 0.5;
-        }
-
-        .expertos-content {
-            position: relative;
-            z-index: 2;
-        }
-
-        .expertos h2 { 
-            color: var(--amarillo); 
-            font-size: 2.2rem;
-            margin-bottom: 30px;
-            text-align: center;
-        }
-
-        /* Lista Check */
-        .check-list { 
-            list-style: none; 
-            padding: 0; 
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .check-list li { 
-            background: rgba(255, 255, 255, 0.1);
-            padding: 20px;
-            border-radius: 15px;
-            display: flex; 
-            align-items: flex-start; 
-            font-size: 1.1rem;
-            transition: background 0.3s;
-        }
-        
-        .check-list li:hover {
-            background: rgba(255, 255, 255, 0.2);
-        }
-
-        .check-list li::before { 
-            content: "✅"; 
-            margin-right: 15px; 
-            font-size: 1.5rem;
-        }
-
-        /* Call to Action */
-        .cta-section {
-            text-align: center;
-            margin: 80px 0 40px;
-            padding: 40px;
-            background: rgba(25, 118, 210, 0.05);
-            border-radius: 30px;
-        }
-
-        .cta-section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-        }
-
-        .cta-container { 
-            text-align: center; 
-            position: sticky; 
-            bottom: 30px; 
-            z-index: 100;
-        }
-
-        .btn-principal {
-            background: var(--verde-wa);
-            color: var(--blanco);
-            padding: 20px 50px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.3rem;
-            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            border: 2px solid transparent;
-        }
-
-        .btn-principal:hover { 
-            transform: scale(1.05) translateY(-5px); 
-            background: var(--verde-wa-hover);
-            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.5);
-        }
-
-        footer {
-            text-align: center; 
-            padding: 40px; 
-            color: #777;
-            font-weight: 600;
-            border-top: 1px solid #eaeaea;
-            margin-top: 40px;
-        }
-
-        /* Media Queries */
-        @media (max-width: 900px) {
-            .hero-container {
-                flex-direction: column;
-                text-align: center;
-            }
-            .hero-content {
-                text-align: center;
-            }
-            .hero-content p {
-                margin: 0 auto 30px;
-            }
-            .check-list {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .hero-content h1 { font-size: 2.5rem; }
-            .garantia-box { padding: 30px 20px; }
-            .btn-principal {
-                padding: 15px 30px;
-                font-size: 1.1rem;
-                width: 90%;
-                justify-content: center;
-            }
-        }
-    </style>
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
+
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <header>
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="badge-profesional">Educación de Alto Nivel</span>
-                <h1>Clases de Refuerzo que Sí Funcionan</h1>
-                <p>Transformamos la frustración escolar en excelentes calificaciones con pedagogos expertos. Resultados visibles desde la primera semana.</p>
-                <!-- Botón Secundario Opcional -->
-                <a href="#contacto" style="display:inline-block; padding: 12px 25px; border-radius: 50px; font-weight: bold; background: rgba(255,255,255,0.2); color: white; text-decoration: none; border: 2px solid white; transition: 0.3s; margin-top: 10px;" onmouseover="this.style.background='white'; this.style.color='var(--morado)';" onmouseout="this.style.background='rgba(255,255,255,0.2)'; this.style.color='white';">Conocer más</a>
-            </div>
-            <div class="hero-image">
-                <img src="./animated_students.png" alt="Estudiantes felices aprendiendo animados 3D">
-            </div>
-        </div>
-    </header>
-
-    <div class="container" id="contacto">
-        
-        <section class="garantia-box">
-            <h2>Nuestra Promesa: Clases Garantizadas</h2>
-            <p style="font-size: 1.1rem; max-width: 800px; margin: 15px 0;">No somos solo estudiantes dando tutorías. Somos <strong>profesionales con años de experiencia</strong> dedicados a entender cómo aprende tu hijo. Si el tema es difícil, lo explicamos mil veces de formas diferentes hasta que lo domine por completo.</p>
-            <div class="precio-tag">Desde $5 / Hora</div>
-        </section>
-
-        <section class="grid-beneficios">
-            <div class="beneficio-card">
-                <div class="beneficio-icon">👨‍🏫</div>
-                <h3>Profesionales Titulados</h3>
-                <p>Tu hijo no improvisará. Recibirá guía de docentes que conocen el currículo escolar actual y las mejores metodologías.</p>
-            </div>
-            <div class="beneficio-card">
-                <div class="beneficio-icon">📈</div>
-                <h3>Mejora de Notas Real</h3>
-                <p>Enfocamos el esfuerzo en los puntos débiles para ver resultados y subir calificaciones desde la primera semana.</p>
-            </div>
-            <div class="beneficio-card">
-                <div class="beneficio-icon">🧠</div>
-                <h3>Técnicas de Estudio</h3>
-                <p>No solo resolvemos la tarea; les enseñamos <strong>cómo estudiar solos</strong> para ser independientes en el futuro.</p>
-            </div>
-        </section>
-
-        <section class="expertos">
-            <div class="expertos-content">
-                <h2>¿Por qué confiar el futuro de tus hijos en nosotros?</h2>
-                <ul class="check-list">
-                    <li>
-                        <div>
-                            <strong>Métodos Interactivos</strong><br>
-                            <span style="font-size: 0.95rem; opacity: 0.9;">Olvida las clases aburridas. Usamos herramientas que mantienen al niño motivado y enfocado.</span>
-                        </div>
-                    </li>
-                    <li>
-                        <div>
-                            <strong>Preparación Estratégica</strong><br>
-                            <span style="font-size: 0.95rem; opacity: 0.9;">Simulamos exámenes reales para que lleguen al aula sin nervios y con total seguridad.</span>
-                        </div>
-                    </li>
-                    <li>
-                        <div>
-                            <strong>Apoyo Integral</strong><br>
-                            <span style="font-size: 0.95rem; opacity: 0.9;">Cubrimos Primaria y Secundaria en todas las materias clave (Matemáticas, Ciencias, Lenguaje, etc).</span>
-                        </div>
-                    </li>
-                    <li>
-                        <div>
-                            <strong>Paciencia Infinita</strong><br>
-                            <span style="font-size: 0.95rem; opacity: 0.9;">Entendemos que cada niño tiene su ritmo. Creamos un ambiente seguro, sin presión.</span>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="cta-section">
-            <h2>¡No esperes a que bajen las notas!</h2>
-            <p style="font-size: 1.2rem; margin-bottom: 20px;">Asegura el cupo de tu hijo y dale la ventaja académica que necesita para destacar.</p>
-        </section>
-
-        <div class="cta-container">
-            <a href="https://wa.me/593998894898" class="btn-principal" target="_blank" rel="noopener noreferrer">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
-                </svg>
-                ¡Quiero Agendar una Clase Ahora!
-            </a>
-            <p style="margin-top: 15px; font-size: 0.9rem; color: #666; font-weight: 600;">⚡ Respuesta inmediata por WhatsApp</p>
-        </div>
-
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Nivelaciones Acosta, inicio">Nivelaciones <span>Acosta</span></a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#primera-clase">Primera clase</a>
+        <a href="#preguntas">Preguntas</a>
+        <a class="button button-primary" href="https://wa.me/593998894898?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20clases%20de%20refuerzo%20escolar." target="_blank" rel="noopener noreferrer">Consultar horarios</a>
+      </nav>
     </div>
+  </header>
 
-    <footer>
-        <p>Lunes a Sábado | 0998894898</p>
-        <p style="font-size: 0.8rem; margin-top: 5px; opacity: 0.7;">Educación transformadora para el éxito escolar.</p>
-    </footer>
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" style="color:#82ded8">Los Dos Puentes · Sur de Quito</span>
+          <h1>Refuerzo escolar <strong>y nivelación</strong></h1>
+          <p class="hero-lead">Acompañamos a estudiantes de 1.º a 6.º de Básica para que comprendan sus materias y desarrollen sus tareas con paciencia, guía y explicación paso a paso.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/593998894898?text=Hola%2C%20quisiera%20consultar%20un%20horario%20para%20refuerzo%20escolar." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+            <a class="button button-secondary" href="#servicios">Ver servicios</a>
+          </div>
+          <div class="hero-notes" aria-label="Características principales">
+            <span class="hero-note">15 años de experiencia</span>
+            <span class="hero-note">Atención personalizada</span>
+            <span class="hero-note">Grupos reducidos</span>
+          </div>
+        </div>
 
+        <div class="hero-visual" aria-label="Docente de Nivelaciones Acosta">
+          <img src="avatar-docente.webp" width="720" height="987" alt="Avatar ilustrado de la docente de Nivelaciones Acosta" fetchpriority="high">
+          <div class="price-badge" aria-label="Precio desde cinco dólares por hora">
+            <span>Clases desde</span>
+            <strong>$5 / hora</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Razones para confiar">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>15 años enseñando</strong>
+          <span>Experiencia real acompañando a niños de escuela.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Primera clase con valoración</strong>
+          <span>Identificamos qué temas necesita reforzar el estudiante.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Aprender, no copiar</strong>
+          <span>Explicamos el proceso para que pueda resolver por sí mismo.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Apoyo según sus necesidades</span>
+          <h2>¿En qué podemos ayudar?</h2>
+          <p>Trabajamos los temas que el estudiante necesita reforzar, sin convertir la clase en una sala donde simplemente se completan deberes.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">01</span>
+            <h3>Acompañamiento de tareas</h3>
+            <p>Guía y explicación para que el estudiante comprenda qué debe hacer y cómo resolverlo.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">02</span>
+            <h3>Lectura y escritura</h3>
+            <p>Práctica de lectura, escritura, ortografía, dictado y expresión de ideas según su nivel.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">03</span>
+            <h3>Comprensión lectora</h3>
+            <p>Actividades para identificar ideas, responder preguntas y explicar textos con sus palabras.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">04</span>
+            <h3>Matemáticas</h3>
+            <p>Operaciones, problemas y contenidos del nivel, con apoyo complementario cuando el tema lo requiere.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">05</span>
+            <h3>Ciencias y Estudios Sociales</h3>
+            <p>Explicación de contenidos, repaso de conceptos y apoyo para trabajos escolares.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number" aria-hidden="true">06</span>
+            <h3>Preparación para evaluaciones</h3>
+            <p>Repaso puntual de temas y práctica de actividades antes de una lección o evaluación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method" id="primera-clase">
+      <div class="container method-grid">
+        <figure class="form-preview">
+          <img src="ficha-valoracion.webp" width="900" height="1165" loading="lazy" alt="Ejemplo de la ficha de valoración académica utilizada en la primera clase">
+        </figure>
+
+        <div>
+          <span class="eyebrow">Primera clase</span>
+          <h2>Conocer primero, reforzar después</h2>
+          <p class="method-intro">La primera clase se cobra normalmente e incluye una valoración académica breve. No es un examen clínico: es una observación educativa para saber por dónde comenzar.</p>
+
+          <div class="steps">
+            <div class="step">
+              <span class="step-number">1</span>
+              <div><strong>Escuchamos la dificultad</strong><p>Conversamos con el representante y el estudiante.</p></div>
+            </div>
+            <div class="step">
+              <span class="step-number">2</span>
+              <div><strong>Revisamos cuadernos y actividades</strong><p>Observamos lectura, escritura, comprensión o Matemáticas según el caso.</p></div>
+            </div>
+            <div class="step">
+              <span class="step-number">3</span>
+              <div><strong>Proponemos un primer plan</strong><p>Indicamos qué trabajar y con qué frecuencia conviene comenzar.</p></div>
+            </div>
+          </div>
+
+          <p class="method-note">La ficha orienta el acompañamiento académico. No constituye un diagnóstico psicológico, médico ni psicopedagógico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container experience-grid">
+        <div>
+          <span class="eyebrow">Nuestra forma de enseñar</span>
+          <h2>Paciencia y explicación paso a paso</h2>
+          <p>La experiencia docente permite reconocer que cada niño aprende a un ritmo diferente. Por eso la atención se adapta al tema, al grado y a la dificultad que presenta.</p>
+          <ul class="proof-list">
+            <li>Docente con 15 años de experiencia enseñando.</li>
+            <li>Atención personalizada y grupos reducidos.</li>
+            <li>Apoyo complementario en Matemáticas cuando el nivel lo requiere.</li>
+            <li>Comunicación directa con el representante.</li>
+          </ul>
+        </div>
+
+        <div class="experience-card">
+          <blockquote>“No buscamos solamente terminar la tarea; buscamos que el estudiante comprenda cómo resolverla.”</blockquote>
+          <p>Ese es el principio que guía cada clase de Nivelaciones Acosta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--pale)">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modalidades y horarios</span>
+          <h2>Elige la atención que necesitan</h2>
+          <p>La prioridad es recibir a los estudiantes en nuestro espacio de Los Dos Puentes, donde contamos con mesas, sillas y material para trabajar.</p>
+        </div>
+
+        <div class="modalities">
+          <article class="modality-card">
+            <span class="modality-label">Modalidad principal</span>
+            <h3>En nuestro espacio</h3>
+            <p><strong>Desde $5 por hora.</strong> Atención para estudiantes de 1.º a 6.º de Básica en Los Dos Puentes, Sur de Quito.</p>
+            <p>Horarios de lunes a viernes y fines de semana previa coordinación.</p>
+          </article>
+          <article class="modality-card">
+            <span class="modality-label">Sectores cercanos</span>
+            <h3>Clases a domicilio</h3>
+            <p>Disponibles en Los Dos Puentes y sectores cercanos, hasta aproximadamente La Villaflora.</p>
+            <p><strong>El domicilio tiene costo adicional</strong> según la ubicación y el traslado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="preguntas">
+      <div class="container faq-grid">
+        <div>
+          <span class="eyebrow">Antes de reservar</span>
+          <h2>Preguntas frecuentes</h2>
+          <p style="color:var(--muted)">Si todavía tienes dudas, escríbenos indicando el grado y la materia que necesita reforzar el estudiante.</p>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>¿Cuánto cuesta una clase?</summary>
+            <p>Las clases de refuerzo escolar tienen un precio desde $5 por hora en nuestro espacio. El valor a domicilio cambia según la ubicación.</p>
+          </details>
+          <details>
+            <summary>¿La valoración académica es gratuita?</summary>
+            <p>No es una sesión separada ni gratuita. Está incluida dentro de la primera clase, que se paga normalmente.</p>
+          </details>
+          <details>
+            <summary>¿Qué debe llevar el estudiante?</summary>
+            <p>Cuadernos, libros, tareas o evaluaciones recientes relacionadas con la materia que necesita reforzar.</p>
+          </details>
+          <details>
+            <summary>¿Ustedes hacen las tareas?</summary>
+            <p>Acompañamos al estudiante, explicamos el tema y revisamos su trabajo. El objetivo es que comprenda y participe en la resolución.</p>
+          </details>
+          <details>
+            <summary>¿Cómo reservo un horario?</summary>
+            <p>Escríbenos por WhatsApp con el nombre, edad, grado, materia y horario de preferencia. Confirmaremos la disponibilidad.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container cta-box">
+        <div>
+          <h2>Agenda la primera clase</h2>
+          <p>Cuéntanos el grado y la dificultad del estudiante para recomendarte el horario más adecuado.</p>
+        </div>
+        <a class="button button-primary" href="https://wa.me/593998894898?text=Hola%2C%20quisiera%20reservar%20una%20primera%20clase%20de%20refuerzo%20escolar." target="_blank" rel="noopener noreferrer">WhatsApp: 099 889 4898</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Nivelaciones <span>Acosta</span></div>
+        <div class="footer-small">Refuerzo escolar en Los Dos Puentes, Sur de Quito.</div>
+      </div>
+      <div class="footer-small">© 2026 Nivelaciones Acosta · Atención previa coordinación.</div>
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/593998894898?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20refuerzo%20escolar." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp al 099 889 4898">Consultar por WhatsApp</a>
 </body>
 </html>
