@@ -1,0 +1,17 @@
+{
+  "name": "Nivelaciones Acosta",
+  "short_name": "Nivelaciones",
+  "description": "Refuerzo escolar y nivelación en Los Dos Puentes, Sur de Quito.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#17365d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
